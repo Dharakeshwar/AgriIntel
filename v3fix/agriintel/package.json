@@ -1,0 +1,14 @@
+{
+  "name": "agriintel-cloud-ai",
+  "version": "1.0.0",
+  "description": "AgriIntel Cloud AI - Smart Agriculture Platform",
+  "private": true,
+  "scripts": {
+    "install:all":   "npm install --prefix server && npm install --prefix client",
+    "dev:server":    "npm run dev --prefix server",
+    "dev:client":    "npm run dev --prefix client",
+    "dev:ai":        "cd ai-service && uvicorn app:app --reload --port 8000",
+    "build:client":  "npm run build --prefix client",
+    "start:server":  "npm start --prefix server"
+  }
+}

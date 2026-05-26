@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: agriintel-backend
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: WEATHER_API_KEY
+        sync: false
+      - key: PLANTNET_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: PYTHON_AI_SERVICE_URL
+        sync: false

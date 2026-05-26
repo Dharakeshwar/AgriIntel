@@ -1,0 +1,170 @@
+export const translations = {
+  en: {
+    // Nav
+    dashboard:    'Dashboard',
+    cropAdvisor:  'Crop Advisor',
+    yieldAdvisor: 'Yield Advisor',
+    fertAdvisor:  'Fertilizer Advisor',
+    diseaseAdvisor:'Disease Advisor',
+    weatherAdvisor:'Weather Advisor',
+    marketAdvisor: 'Market Advisor',
+    irrigAdvisor:  'Irrigation Advisor',
+    history:       'History',
+    profile:       'My Profile',
+    // Common
+    analyse:       'Analyse',
+    loading:       'Loading...',
+    submit:        'Submit',
+    result:        'Result',
+    advice:        'Advisory',
+    risk:          'Risk Level',
+    location:      'Location',
+    // Crop
+    nitrogen:      'Nitrogen (N) kg/ha',
+    phosphorus:    'Phosphorus (P) kg/ha',
+    potassium:     'Potassium (K) kg/ha',
+    soilPH:        'Soil pH',
+    cropSuitability:'Analyse Crop Suitability',
+    uploadSoil:    'Upload Soil Report (PDF)',
+    // Disease
+    uploadLeaf:    'Upload Leaf Image',
+    detectDisease: 'Detect Disease',
+    plant:         'Plant Identified',
+    disease:       'Disease Detected',
+    confidence:    'Confidence',
+    treatment:     'Treatment Advice',
+    nextStep:      'Next Steps',
+    // Weather
+    getWeather:    'Get Weather',
+    // Market
+    selectCrop:    'Select Crop',
+    getMarket:     'Get Market Data',
+    currentPrice:  'Current Price',
+    bestMandi:     'Best Mandi',
+    trend:         'Price Trend',
+    // Chat
+    askAnything:   'Ask me anything...',
+    poweredBy:     'Powered by OpenRouter AI',
+    // Auth
+    login:         'Sign In',
+    register:      'Create Account',
+    email:         'Email Address',
+    password:      'Password',
+    name:          'Full Name',
+    logout:        'Logout',
+  },
+  ta: {
+    // Nav
+    dashboard:    'டாஷ்போர்டு',
+    cropAdvisor:  'பயிர் ஆலோசகர்',
+    yieldAdvisor: 'மகசூல் ஆலோசகர்',
+    fertAdvisor:  'உர ஆலோசகர்',
+    diseaseAdvisor:'நோய் ஆலோசகர்',
+    weatherAdvisor:'வானிலை ஆலோசகர்',
+    marketAdvisor: 'சந்தை ஆலோசகர்',
+    irrigAdvisor:  'நீர்ப்பாசன ஆலோசகர்',
+    history:       'வரலாறு',
+    profile:       'என் சுயவிவரம்',
+    // Common
+    analyse:       'பகுப்பாய்வு',
+    loading:       'ஏற்றுகிறது...',
+    submit:        'சமர்ப்பி',
+    result:        'முடிவு',
+    advice:        'ஆலோசனை',
+    risk:          'ஆபத்து நிலை',
+    location:      'இடம்',
+    // Crop
+    nitrogen:      'நைட்ரஜன் (N) கி/ஹெ',
+    phosphorus:    'பாஸ்பரஸ் (P) கி/ஹெ',
+    potassium:     'பொட்டாசியம் (K) கி/ஹெ',
+    soilPH:        'மண் pH',
+    cropSuitability:'பயிர் பொருத்தத்தை பகுப்பாய்வு செய்',
+    uploadSoil:    'மண் அறிக்கையை பதிவேற்று (PDF)',
+    // Disease
+    uploadLeaf:    'இலை படத்தை பதிவேற்று',
+    detectDisease: 'நோயை கண்டறி',
+    plant:         'கண்டறியப்பட்ட தாவரம்',
+    disease:       'கண்டறியப்பட்ட நோய்',
+    confidence:    'நம்பகத்தன்மை',
+    treatment:     'சிகிச்சை ஆலோசனை',
+    nextStep:      'அடுத்த படிகள்',
+    // Weather
+    getWeather:    'வானிலை பெறு',
+    // Market
+    selectCrop:    'பயிரை தேர்ந்தெடு',
+    getMarket:     'சந்தை தகவல் பெறு',
+    currentPrice:  'தற்போதைய விலை',
+    bestMandi:     'சிறந்த மண்டி',
+    trend:         'விலை போக்கு',
+    // Chat
+    askAnything:   'எதையும் கேளுங்கள்...',
+    poweredBy:     'OpenRouter AI ஆல் இயக்கப்படுகிறது',
+    // Auth
+    login:         'உள்நுழைய',
+    register:      'கணக்கு உருவாக்கு',
+    email:         'மின்னஞ்சல் முகவரி',
+    password:      'கடவுச்சொல்',
+    name:          'முழு பெயர்',
+    logout:        'வெளியேறு',
+  },
+  hi: {
+    // Nav
+    dashboard:    'डैशबोर्ड',
+    cropAdvisor:  'फसल सलाहकार',
+    yieldAdvisor: 'उपज सलाहकार',
+    fertAdvisor:  'उर्वरक सलाहकार',
+    diseaseAdvisor:'रोग सलाहकार',
+    weatherAdvisor:'मौसम सलाहकार',
+    marketAdvisor: 'बाजार सलाहकार',
+    irrigAdvisor:  'सिंचाई सलाहकार',
+    history:       'इतिहास',
+    profile:       'मेरी प्रोफ़ाइल',
+    // Common
+    analyse:       'विश्लेषण करें',
+    loading:       'लोड हो रहा है...',
+    submit:        'जमा करें',
+    result:        'परिणाम',
+    advice:        'सलाह',
+    risk:          'जोखिम स्तर',
+    location:      'स्थान',
+    // Crop
+    nitrogen:      'नाइट्रोजन (N) किग्रा/हेक्टेयर',
+    phosphorus:    'फास्फोरस (P) किग्रा/हेक्टेयर',
+    potassium:     'पोटेशियम (K) किग्रा/हेक्टेयर',
+    soilPH:        'मिट्टी pH',
+    cropSuitability:'फसल उपयुक्तता विश्लेषण',
+    uploadSoil:    'मिट्टी रिपोर्ट अपलोड करें (PDF)',
+    // Disease
+    uploadLeaf:    'पत्ती की छवि अपलोड करें',
+    detectDisease: 'रोग का पता लगाएं',
+    plant:         'पहचाना गया पौधा',
+    disease:       'पता चला रोग',
+    confidence:    'विश्वास',
+    treatment:     'उपचार सलाह',
+    nextStep:      'अगले कदम',
+    // Weather
+    getWeather:    'मौसम प्राप्त करें',
+    // Market
+    selectCrop:    'फसल चुनें',
+    getMarket:     'बाजार डेटा प्राप्त करें',
+    currentPrice:  'वर्तमान मूल्य',
+    bestMandi:     'सर्वश्रेष्ठ मंडी',
+    trend:         'मूल्य प्रवृत्ति',
+    // Chat
+    askAnything:   'कुछ भी पूछें...',
+    poweredBy:     'OpenRouter AI द्वारा संचालित',
+    // Auth
+    login:         'साइन इन करें',
+    register:      'खाता बनाएं',
+    email:         'ईमेल पता',
+    password:      'पासवर्ड',
+    name:          'पूरा नाम',
+    logout:        'लॉग आउट',
+  }
+}
+
+export const LANGUAGES = [
+  { code: 'en', label: 'English',  flag: '🇬🇧' },
+  { code: 'ta', label: 'தமிழ்',    flag: '🇮🇳' },
+  { code: 'hi', label: 'हिंदी',     flag: '🇮🇳' },
+]

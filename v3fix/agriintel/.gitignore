@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.h5
+*.pkl
+__pycache__/
+*.pyc
+.venv/
+venv/
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+.DS_Store
