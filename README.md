@@ -38,6 +38,19 @@ The platform helps farmers and users make better agricultural decisions using AI
 - Supports multiple languages for better accessibility.
 
 ---
+## ✨ Proposed & Upcoming Features
+##🏡 Multi-Plot Farm Profiles:##
+-  Save individual fields with acreage, soil type, and active crops for tailored recommendations.
+**📅 Crop Cycle & Task Planner:**
+- Automated timelines for sowing, nutrient application, irrigation, and harvest milestones.
+**🎤 Voice & Audio Guidance:**
+-  Speech input and voice playback in supported regional languages.
+ **🐛 Pest Risk & Soil Log History:**
+-  Track past recommendations, soil test entries, and seasonal pest alerts.
+**📶 Low-Bandwidth Caching:**
+- Retain recent advisories and alerts when network connectivity is limited.
+
+---
 
 # 🛠 Tech Stack
 
